@@ -36,6 +36,7 @@ client.once("ready", () => {
 });
 
 client.on("messageCreate", async (message) => {
+  console.log("Message detected:", message.content);
   if (message.author.bot) return;
   if (!message.content.startsWith("!")) return;
 
